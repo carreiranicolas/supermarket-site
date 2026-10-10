@@ -30,14 +30,13 @@ class Carrinho(ModelBase):
                 item_carrinho, criado= self.itens_carrinho.get_or_create(
                     produto=produto,
                     defaults={
-                        "quantidade": qtd_item
+                        "quantidade": int(qtd_item)
                     }
                 )
 
                 if not criado:
-                    item_carrinho.quantidade += qtd_item
+                    item_carrinho.quantidade += int(qtd_item)
                     item_carrinho.save()
-
         
 
 

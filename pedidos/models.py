@@ -7,13 +7,17 @@ from core.models import ModelBase
 
 
 class Status(ModelBase):
-    STATUS_CHOICES = [
-        ("enviado", "Enviado"),
-        ("recebido", "Recebido"),
-        ("cancelado", "Cancelado")
-    ]
 
-    nome = models.CharField(max_length=20, choices=STATUS_CHOICES, default="enviado")
+    nome = models.CharField(max_length=25)
+
+    class Meta:
+        ordering = ['nome']
+        verbose_name = 'Status'
+        verbose_name_plural = 'Status'
+
+    def __str__(self):
+        return self.nome
+
 
 class Pedido(ModelBase):
     produtos = models.ManyToManyField(
@@ -24,7 +28,7 @@ class Pedido(ModelBase):
 
     usuario = models.ForeignKey(
         to=Usuario,
-        on_delete=models.CASCADE,
+        on_delete=models.PROTECT,
         related_name="pedidos"
     )
 
@@ -34,6 +38,7 @@ class Pedido(ModelBase):
         related_name="pedidos"
     )
 
+
     @property
     def preco_total(self):
         # Faço pedido = Pedido.objects.get(pk=1)
@@ -41,7 +46,8 @@ class Pedido(ModelBase):
 
         return sum(item.subtotal for item in self.itens_pedido.all())
 
-
+    def __str__(self):
+        return f'Pedido Nº{self.id} - {self.usuario}'
 
 class ItemPedido(models.Model):
     pedido = models.ForeignKey(Pedido, on_delete=models.CASCADE, related_name='itens_pedido')
@@ -49,17 +55,41 @@ class ItemPedido(models.Model):
     quantidade = models.PositiveIntegerField()
     preco_unitario = models.DecimalField(max_digits=10, decimal_places=2)
 
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=['pedido', 'produto'],
+                name='unico_produto_por_pedido'
+            )
+        ]
+
     @property
     def subtotal(self):
         return  self.preco_unitario * self.quantidade
 
+    def __str__(self):
+        return f'{self.pedido} - {self.produto} ({self.quantidade})'
+
+
+class FormaPagamento(ModelBase):
+    nome = models.CharField(max_length=25)
+
+
+    class Meta:
+        verbose_name = "Forma de Pagamento"
+        verbose_name_plural = "Formas de Pagamento"
+
+    def __str__(self):
+        return f'{self.nome}'
+
 
 class Pagamento(ModelBase):
-    PAGAMENTO_CHOICES = [
-        ("cartão", "Cartão"),
-        ("boleto", "Boleto"),
-        ("pix", "PIX")
-    ]
+
+    forma_pagamento = models.ForeignKey(
+        to=FormaPagamento,
+        on_delete=models.PROTECT,
+        related_name='pagamentos'
+    )
 
     pedido = models.OneToOneField(
         to=Pedido,
@@ -67,6 +97,4 @@ class Pagamento(ModelBase):
         related_name="pagamento",
     )
     
-    forma = models.CharField(max_length=20, choices=PAGAMENTO_CHOICES, default="pix")
-
     valor = models.DecimalField(max_digits=10, decimal_places=2)
