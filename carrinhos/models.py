@@ -1,16 +1,52 @@
 from django.db import models
 from core.models import ModelBase
+from contas.models import Usuario
 from produtos.models import Produto
 
 
 # Create your models here.
 
 class Carrinho(ModelBase):
+
+    usuario = models.OneToOneField(
+        to=Usuario,
+        on_delete=models.CASCADE,
+        related_name='carrinho'
+    )
+
     produtos = models.ManyToManyField(
         to=Produto,
         through="ItemCarrinho",
         related_name='carrinhos'
     )
+
+    def mesclar_sessao(self, dados: dict):
+        
+        for id_item, qtd_item in dados.items():
+            produto = Produto.objects.filter(pk=int(id_item)).first()
+
+            if produto:
+
+                item_carrinho, criado= self.itens_carrinho.get_or_create(
+                    produto=produto,
+                    defaults={
+                        "quantidade": qtd_item
+                    }
+                )
+
+                if not criado:
+                    item_carrinho.quantidade += qtd_item
+                    item_carrinho.save()
+
+        
+
+
+
+                
+
+                
+
+
 
 class ItemCarrinho(models.Model):
     carrinho = models.ForeignKey(

@@ -121,6 +121,8 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
+AUTH_USER_MODEL = 'contas.Usuario'
+
 # COOKIES
 
 SESSION_COOKIE_AGE = 60 * 60 * 24 * 2 # Mantém os cookies por 3 dias (padrão é 2 semn)
