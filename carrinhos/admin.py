@@ -1,11 +1,13 @@
 from django.contrib import admin
-from .models import Carrinho
+from .models import Carrinho, ItemCarrinho
 
 # Register your models here.
 
 #IN LINES
 
-#TODO: Montar inline de ItemCarrinho
+class ItemCarrinhoInline(admin.TabularInline):
+    model = ItemCarrinho
+    extra = 1
 
 
 #MODELS ADMIN
@@ -17,3 +19,5 @@ class CarrinhoAdmin(admin.ModelAdmin):
         'adicionado_em',
         'atualizado_em'
     ]
+
+    inlines = [ItemCarrinhoInline]

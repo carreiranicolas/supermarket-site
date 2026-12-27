@@ -1,0 +1,102 @@
+[
+  {
+    "model": "pedidos.status",
+    "pk": 1,
+    "fields": {
+      "adicionado_em": "2026-12-27T20:49:48.687Z",
+      "atualizado_em": "2026-12-27T20:49:48.687Z",
+      "excluido": false,
+      "nome": "Processando"
+    }
+  },
+  {
+    "model": "pedidos.status",
+    "pk": 2,
+    "fields": {
+      "adicionado_em": "2026-12-27T20:49:55.299Z",
+      "atualizado_em": "2026-12-27T20:49:55.299Z",
+      "excluido": false,
+      "nome": "Em entrega"
+    }
+  },
+  {
+    "model": "pedidos.status",
+    "pk": 3,
+    "fields": {
+      "adicionado_em": "2026-12-27T20:50:08.130Z",
+      "atualizado_em": "2026-12-27T20:50:08.130Z",
+      "excluido": false,
+      "nome": "Processado"
+    }
+  },
+  {
+    "model": "pedidos.status",
+    "pk": 4,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:30:04Z",
+      "atualizado_em": "2026-12-27T21:30:04Z",
+      "excluido": false,
+      "nome": "Pendente"
+    }
+  },
+  {
+    "model": "pedidos.status",
+    "pk": 5,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:30:05Z",
+      "atualizado_em": "2026-12-27T21:30:05Z",
+      "excluido": false,
+      "nome": "Entregue"
+    }
+  },
+  {
+    "model": "pedidos.status",
+    "pk": 6,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:30:06Z",
+      "atualizado_em": "2026-12-27T21:30:06Z",
+      "excluido": false,
+      "nome": "Cancelado"
+    }
+  },
+  {
+    "model": "pedidos.formapagamento",
+    "pk": 1,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:31:01Z",
+      "atualizado_em": "2026-12-27T21:31:01Z",
+      "excluido": false,
+      "nome": "Pix"
+    }
+  },
+  {
+    "model": "pedidos.formapagamento",
+    "pk": 2,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:31:02Z",
+      "atualizado_em": "2026-12-27T21:31:02Z",
+      "excluido": false,
+      "nome": "Cartão de Crédito"
+    }
+  },
+  {
+    "model": "pedidos.formapagamento",
+    "pk": 3,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:31:03Z",
+      "atualizado_em": "2026-12-27T21:31:03Z",
+      "excluido": false,
+      "nome": "Cartão de Débito"
+    }
+  },
+  {
+    "model": "pedidos.formapagamento",
+    "pk": 4,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:31:04Z",
+      "atualizado_em": "2026-12-27T21:31:04Z",
+      "excluido": false,
+      "nome": "Dinheiro"
+    }
+  }
+]

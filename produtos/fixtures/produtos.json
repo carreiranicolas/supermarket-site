@@ -1,0 +1,332 @@
+[
+  {
+    "model": "produtos.categoria",
+    "pk": 1,
+    "fields": {
+      "adicionado_em": "2026-12-27T20:48:20.268Z",
+      "atualizado_em": "2026-12-27T20:48:20.268Z",
+      "excluido": false,
+      "nome": "Alimento"
+    }
+  },
+  {
+    "model": "produtos.categoria",
+    "pk": 2,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:00:02Z",
+      "atualizado_em": "2026-12-27T21:00:02Z",
+      "excluido": false,
+      "nome": "Bebidas"
+    }
+  },
+  {
+    "model": "produtos.categoria",
+    "pk": 3,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:00:03Z",
+      "atualizado_em": "2026-12-27T21:00:03Z",
+      "excluido": false,
+      "nome": "Hortifruti"
+    }
+  },
+  {
+    "model": "produtos.categoria",
+    "pk": 4,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:00:04Z",
+      "atualizado_em": "2026-12-27T21:00:04Z",
+      "excluido": false,
+      "nome": "Padaria"
+    }
+  },
+  {
+    "model": "produtos.categoria",
+    "pk": 5,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:00:05Z",
+      "atualizado_em": "2026-12-27T21:00:05Z",
+      "excluido": false,
+      "nome": "Limpeza"
+    }
+  },
+  {
+    "model": "produtos.categoria",
+    "pk": 6,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:00:06Z",
+      "atualizado_em": "2026-12-27T21:00:06Z",
+      "excluido": false,
+      "nome": "Higiene"
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 1,
+    "fields": {
+      "adicionado_em": "2026-12-27T20:48:36.264Z",
+      "atualizado_em": "2026-12-27T20:48:36.264Z",
+      "excluido": false,
+      "nome": "Arroz",
+      "categoria": 1,
+      "estoque": 20,
+      "preco": "20.00",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 2,
+    "fields": {
+      "adicionado_em": "2026-12-27T20:48:54.750Z",
+      "atualizado_em": "2026-12-27T20:48:54.750Z",
+      "excluido": false,
+      "nome": "Feijão",
+      "categoria": 1,
+      "estoque": 25,
+      "preco": "12.84",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 3,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:03:00Z",
+      "atualizado_em": "2026-12-27T21:03:00Z",
+      "excluido": false,
+      "nome": "Macarrão Espaguete 500g",
+      "categoria": 1,
+      "estoque": 60,
+      "preco": "4.99",
+      "desconto": "10.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 4,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:04:00Z",
+      "atualizado_em": "2026-12-27T21:04:00Z",
+      "excluido": false,
+      "nome": "Óleo de Soja 900ml",
+      "categoria": 1,
+      "estoque": 40,
+      "preco": "7.89",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 5,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:05:00Z",
+      "atualizado_em": "2026-12-27T21:05:00Z",
+      "excluido": false,
+      "nome": "Café Torrado e Moído 500g",
+      "categoria": 1,
+      "estoque": 15,
+      "preco": "24.90",
+      "desconto": "15.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 6,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:06:00Z",
+      "atualizado_em": "2026-12-27T21:06:00Z",
+      "excluido": false,
+      "nome": "Água Mineral 1,5L",
+      "categoria": 2,
+      "estoque": 100,
+      "preco": "3.49",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 7,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:07:00Z",
+      "atualizado_em": "2026-12-27T21:07:00Z",
+      "excluido": false,
+      "nome": "Suco de Laranja 1L",
+      "categoria": 2,
+      "estoque": 30,
+      "preco": "9.90",
+      "desconto": "20.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 8,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:08:00Z",
+      "atualizado_em": "2026-12-27T21:08:00Z",
+      "excluido": false,
+      "nome": "Refrigerante Cola 2L",
+      "categoria": 2,
+      "estoque": 0,
+      "preco": "10.99",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 9,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:09:00Z",
+      "atualizado_em": "2026-12-27T21:09:00Z",
+      "excluido": false,
+      "nome": "Banana Prata (kg)",
+      "categoria": 3,
+      "estoque": 50,
+      "preco": "6.99",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 10,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:10:00Z",
+      "atualizado_em": "2026-12-27T21:10:00Z",
+      "excluido": false,
+      "nome": "Tomate (kg)",
+      "categoria": 3,
+      "estoque": 3,
+      "preco": "8.49",
+      "desconto": "5.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 11,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:11:00Z",
+      "atualizado_em": "2026-12-27T21:11:00Z",
+      "excluido": false,
+      "nome": "Alface Crespa",
+      "categoria": 3,
+      "estoque": 18,
+      "preco": "3.99",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 12,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:12:00Z",
+      "atualizado_em": "2026-12-27T21:12:00Z",
+      "excluido": false,
+      "nome": "Pão de Forma 500g",
+      "categoria": 4,
+      "estoque": 22,
+      "preco": "8.99",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 13,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:13:00Z",
+      "atualizado_em": "2026-12-27T21:13:00Z",
+      "excluido": false,
+      "nome": "Bolo de Cenoura",
+      "categoria": 4,
+      "estoque": 1,
+      "preco": "18.50",
+      "desconto": "50.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 14,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:14:00Z",
+      "atualizado_em": "2026-12-27T21:14:00Z",
+      "excluido": false,
+      "nome": "Detergente Neutro 500ml",
+      "categoria": 5,
+      "estoque": 80,
+      "preco": "2.79",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 15,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:15:00Z",
+      "atualizado_em": "2026-12-27T21:15:00Z",
+      "excluido": false,
+      "nome": "Sabão em Pó 1kg",
+      "categoria": 5,
+      "estoque": 35,
+      "preco": "14.90",
+      "desconto": "12.50",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 16,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:16:00Z",
+      "atualizado_em": "2026-12-27T21:16:00Z",
+      "excluido": false,
+      "nome": "Creme Dental 90g",
+      "categoria": 6,
+      "estoque": 45,
+      "preco": "5.49",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 17,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:17:00Z",
+      "atualizado_em": "2026-12-27T21:17:00Z",
+      "excluido": false,
+      "nome": "Shampoo 350ml",
+      "categoria": 6,
+      "estoque": 12,
+      "preco": "19.90",
+      "desconto": "25.00",
+      "imagem": ""
+    }
+  },
+  {
+    "model": "produtos.produto",
+    "pk": 18,
+    "fields": {
+      "adicionado_em": "2026-12-27T21:18:00Z",
+      "atualizado_em": "2026-12-27T21:18:00Z",
+      "excluido": true,
+      "nome": "Panetone 400g",
+      "categoria": 4,
+      "estoque": 10,
+      "preco": "21.90",
+      "desconto": "0.00",
+      "imagem": ""
+    }
+  }
+]

@@ -1,12 +1,15 @@
 from django.contrib import admin
-from .models import Status, Pedido, Pagamento, FormaPagamento
+from .models import Status, Pedido, ItemPedido, Pagamento, FormaPagamento
 
 # Register your models here.
 
 
 #INLINES
 
-#TODO: Montar inline de ItemPedidos
+class ItemPedidoInline(admin.TabularInline):
+    model = ItemPedido
+    extra = 1
+
 
 # MODELSADMIN
 
@@ -26,6 +29,8 @@ class PedidoAdmin(admin.ModelAdmin):
         'status'
 
     ]
+
+    inlines = [ItemPedidoInline]
 
 @admin.register(FormaPagamento)
 class FormaPagamentoAdmin(admin.ModelAdmin):

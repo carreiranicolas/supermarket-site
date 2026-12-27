@@ -42,7 +42,10 @@ class Carrinho(ModelBase):
 
                 if not criado:
                     item_carrinho.quantidade += int(qtd_item)
-                    item_carrinho.save()  
+                    item_carrinho.save()
+
+    def __str__(self):
+        return f'Carrinho - {self.usuario}'  
 
 
 class ItemCarrinho(models.Model):
@@ -79,3 +82,6 @@ class ItemCarrinho(models.Model):
         # Isso vai melhorar bastante, porque depois, lá na frente, será só fazer:
         # carrinho = Carrinho.objects.get(pk=1)
         # sum(item.subtotal for item in carrinho.itens_carrinho.all())
+    
+    def __str__(self):
+        return f'{self.carrinho} - {self.produto} ({self.quantidade})'

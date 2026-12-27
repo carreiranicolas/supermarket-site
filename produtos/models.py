@@ -1,5 +1,6 @@
 from django.db import models
 from core.models import ModelBase
+from decimal import Decimal, ROUND_HALF_UP
 
 # Create your models here.
 
@@ -28,7 +29,9 @@ class Produto(ModelBase):
         ordering = ['-adicionado_em']
 
     def preco_com_desconto(self):
-        return self.preco * (1 - self.desconto/100)
+
+        valor = self.preco * (1 - self.desconto/100)
+        return valor.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
 
     def __str__(self):

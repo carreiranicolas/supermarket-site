@@ -93,5 +93,5 @@ SESSION_SAVE_EVERY_REQUEST = True         # prazo é renovado a cada requisiçã
 - [ ] Tratar, na exibição do carrinho, itens cujo produto foi excluído.
 - [ ] Validar no checkout se os produtos não foram excluídos.
 - [ ] Implementar validação de estoque ao adicionar/finalizar (fora do escopo do DER, mas necessário na lógica).
-- [ ] Adicionar o inline de `ItemPedido` no admin de `Pedido`.
+- [x] Adicionar os inlines de `ItemPedido` e `ItemCarrinho` no admin.
 - [ ] Fluxo de checkout completo (Carrinho → Pedido → ItemPedido → Pagamento).
