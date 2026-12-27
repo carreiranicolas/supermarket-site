@@ -41,7 +41,7 @@ class Pedido(ModelBase):
 
     @property
     def preco_total(self):
-        # Faço pedido = Pedido.objects.get(pk=1)
+        # Faço: pedido = Pedido.objects.get(pk=1)
         # e a partir do que foi feito abaixo obtenho o preco_total do pedido
 
         return sum(item.subtotal for item in self.itens_pedido.all())

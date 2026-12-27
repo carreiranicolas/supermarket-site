@@ -24,6 +24,3 @@ def mesclar_carrinho_da_sessao(sender, request, user, **kwargs):
 
 
 
-
-
-

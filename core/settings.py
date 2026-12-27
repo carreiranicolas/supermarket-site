@@ -77,7 +77,7 @@ TEMPLATES = [
         # Como usamos templates fora dos apps (na raiz do projeto),
         # usamos essa configutação abaixo. Ai o Django procura templates
         # também neste caminho e não só em apps
-        'DIRS': [BASE_DIR / 'templates'],
+        'DIRS': [BASE_DIR / 'base_templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -152,7 +152,7 @@ STATIC_URL = 'static/'
 # Diz ao Django para buscar estáticos também na pasta /static/ da raiz
 # (ele busca por padrão nos apps)
 STATICFILES_DIRS = [
-    BASE_DIR / 'static',
+    BASE_DIR / 'base_static',
 ]
 
 

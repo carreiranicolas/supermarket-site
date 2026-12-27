@@ -23,7 +23,6 @@ class PedidoAdmin(admin.ModelAdmin):
         'adicionado_em',
         'atualizado_em',
         'excluido',
-        'excluido_em',
         'status'
 
     ]
@@ -35,7 +34,6 @@ class FormaPagamentoAdmin(admin.ModelAdmin):
         'adicionado_em',
         'atualizado_em',
         'excluido',
-        'excluido_em'
     ]
 
 @admin.register(Pagamento)

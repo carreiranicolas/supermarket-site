@@ -20,10 +20,13 @@ class Carrinho(ModelBase):
         related_name='carrinhos'
     )
 
+    # O método abaixo será responsável por pegar o carrinho
+    # da sessão e mesclar com o do banco (a partir da criação de um novo ou pegando o existente)
+
     def mesclar_sessao(self, dados: dict):
         
         for id_item, qtd_item in dados.items():
-            produto = Produto.objects.filter(pk=int(id_item)).first()
+            produto = Produto.objects.filter(pk=int(id_item), excluido=False).first()
 
             if produto:
 
@@ -31,20 +34,15 @@ class Carrinho(ModelBase):
                     produto=produto,
                     defaults={
                         "quantidade": int(qtd_item)
-                    }
+                    } 
+                    # O defaults só é utilizado se não existe o item carrinho.
+                    # Isso acontece porque se ele já encontrar um item carrinho,
+                    # ele não redefine a quantidade, mas sim adiciona a quantidade posteriormente
                 )
 
                 if not criado:
                     item_carrinho.quantidade += int(qtd_item)
-                    item_carrinho.save()
-        
-
-
-
-                
-
-                
-
+                    item_carrinho.save()  
 
 
 class ItemCarrinho(models.Model):
